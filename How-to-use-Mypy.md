@@ -1,4 +1,4 @@
-Mypy is a static type checker for Python and checks programs for type annotations conforming to [PEP 484](https://www.python.org/dev/peps/pep-0484/). In order to get useful diagnostics from mypy, type annotations must be added to the code. More information on Mypy can be found [here](https://mypy.readthedocs.io/en/stable/).
+Mypy is a static type checker for Python and checks programs for type annotations conforming to [PEP 484](https://www.python.org/dev/peps/pep-0484/). In order to get useful diagnostics from Mypy, type annotations must be added to the code. More information on Mypy can be found [here](https://mypy.readthedocs.io/en/stable/).
 
 ## Installation
 
