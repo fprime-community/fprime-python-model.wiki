@@ -95,13 +95,3 @@ class Circle:
 def from_diameter(diameter):
     return Circle(diameter / 2)
 ```
-
-Static type checker options: [Pyre](https://pyre-check.org/), [mypy](http://mypy-lang.org/), [pyright](https://github.com/Microsoft/pyright),[pytype](https://github.com/google/pytype)
-
-- Mypy type checks programs that have type annotations conforming to [PEP 484](https://www.python.org/dev/peps/pep-0484/). The aim is to support almost all Python language constructs in mypy.
-
-Runtime type checkers: Pytypes, Typeguard, beartype
-
-Typeguard
-- Library provides run-time checking for functions with PEP 484 (syntax for function annotations) argument and return type type annotations
-- https://typeguard.readthedocs.io/en/latest/userguide.html
