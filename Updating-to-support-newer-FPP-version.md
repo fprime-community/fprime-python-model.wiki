@@ -29,7 +29,7 @@ If there are updates to fpp-to-json's JSON encoding (under codegen/JsonEncoder),
 ## Tests
 If `fpp-to-json` test reference files were updated, copy the reference AST, location map, and analysis JSON to the appropriate test case at [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests). 
 
-If `fpp-to-json` source FPP files were updated, update the FPP file for the test (for example, if `types.fpp` was updated, update the FPP reference file at [`/tests/types/types.fpp`](https://github.com/fprime-community/fprime-python-model/blob/main/tests/types/types.fpp).
+If `fpp-to-json` source FPP files were updated, update the FPP file for the test (for example, if `types.fpp` was updated, update the FPP reference file in [`/tests/types/types.fpp`](https://github.com/fprime-community/fprime-python-model/blob/main/tests/types/types.fpp).
 
 If new tests were added to `fpp-to-json`, do the following:
 - Create a new directory under [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests) and name it after the test source FPP (for example, if the test case is called `types.fpp`, create a directory `types`).
