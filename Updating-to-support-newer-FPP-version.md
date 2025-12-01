@@ -1,4 +1,4 @@
-Compare current supported version of FPP with version we are updating to (GitHub diff view helps). Check for any of the following changes and update the python implementation accordingly:
+Compare current supported version of FPP with version we are updating to (GitHub diff view helps). Check for any of the following changes and update the Python implementation accordingly:
 
 ## FPP Version
 Update the minimum FPP version located at [`fprime_python_model/model.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/model.py). The version string must match the PEP 440 standard. For example, `3.1.0a10` is acceptable, while `v3.1.0a10-46-g5b2da7ca1` is not.
