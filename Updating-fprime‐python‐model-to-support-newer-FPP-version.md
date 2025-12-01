@@ -1,6 +1,4 @@
-Compare current supported version of FPP with version we are updating to (GitHub diff view helps)
-
-Identify any changes made to the following:
+Compare current supported version of FPP with version we are updating to (GitHub diff view helps). Check for any of the following changes and update the python implementation accordingly:
 
 ## New Lexical Elements
 If any new keywords were added to FPP, update the list of keywords in [`fprime_python_model/fpp_ast/fpp_reserved_words.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/fpp_ast/fpp_reserved_words.py).
@@ -11,11 +9,18 @@ If the AST visitor was updated, update the AST visitor at [`fprime_python_model/
 
 If any of the syntax-specific code generators were updated, update the python implementation to match:
 - AST writer at [`fprime_python_model/utils/fpp_ast_writer.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/utils/fpp_ast_writer.py)
-- FPP writer [`fprime_python_model/utils/fpp_writer.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/utils/fpp_writer.py)
+- FPP writer at [`fprime_python_model/utils/fpp_writer.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/utils/fpp_writer.py)
+
+Update the AST translator located at [`fprime_python_model/translators/ast_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/ast_translator.py).
+
+Update the AST visitor for constructing the AST to ID map to include the new AST [`fprime_python_model/translators/construct_ast_id_map.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/construct_ast_id_map.py)
 
 ## Updated/New Semantics
-Check the analysis/Semantics directory for any changes to data structures or semantic additions. 
-Note: We can ignore any changes to semantic checks since we do not handle these in the python utility.
+Check for new semantics or changes to existing semantic data structures.
+
+Note: We can ignore changes to analyzers/semantic checks since we do not handle these in the python utility.
+
+Update the analysis translator located at [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
 
 ## Updated JSON Encoding
 
