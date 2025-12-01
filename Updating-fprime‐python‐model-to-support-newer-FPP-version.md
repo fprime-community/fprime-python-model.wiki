@@ -18,14 +18,12 @@ Update the AST visitor for constructing the AST to ID map to include the new AST
 ## Updated/New Semantics
 Check for new semantics or changes to existing semantic data structures.
 
-Note: We can ignore changes to analyzers/semantic checks since we do not handle these in the python utility.
+Note: We can ignore changes to analyzers/semantic checks since we do not handle these in the Python utility.
 
 Update the analysis translator located at [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
 
 ## Updated JSON Encoding
-
-* AST - Check for new AST and changes to existing AST data structures
-* Semantics - Check the analysis/Semantics directory for any changes to data structures or semantic additions. Can ignore any changes to semantic checks since we do not handle these in the python utility.
-* AST Visitor
-* FPP Writer
-* fpp-to-json's JSON encoding (under codegen/JsonEncoder)
+If there are updates to fpp-to-json's JSON encoding (under codegen/JsonEncoder), update the JSON to Python translators:
+- AST translator [`fprime_python_model/translators/ast_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/ast_translator.py)
+- location map translator [`fprime_python_model/translators/loc_map_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/loc_map_translator.py)
+- analysis translator [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
