@@ -21,7 +21,7 @@ Update the AST visitor for constructing the AST to ID map to include the new AST
 ## Updated/New Semantics
 Check for new semantics or changes to existing semantic data structures. Note: We can ignore changes to analyzers/semantic checks since we do not handle these in the Python utility.
 
-Update the analysis translator located at [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
+Update the analysis translator located at [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py).
 
 ## Updated JSON Encoding
 If the `fpp-to-json` JSON format has been updated (under codegen/JsonEncoder), update the JSON to Python translators:
