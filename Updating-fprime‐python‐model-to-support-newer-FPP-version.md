@@ -16,9 +16,7 @@ Update the AST translator located at [`fprime_python_model/translators/ast_trans
 Update the AST visitor for constructing the AST to ID map to include the new AST [`fprime_python_model/translators/construct_ast_id_map.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/construct_ast_id_map.py)
 
 ## Updated/New Semantics
-Check for new semantics or changes to existing semantic data structures.
-
-Note: We can ignore changes to analyzers/semantic checks since we do not handle these in the Python utility.
+Check for new semantics or changes to existing semantic data structures. Note: We can ignore changes to analyzers/semantic checks since we do not handle these in the Python utility.
 
 Update the analysis translator located at [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
 
