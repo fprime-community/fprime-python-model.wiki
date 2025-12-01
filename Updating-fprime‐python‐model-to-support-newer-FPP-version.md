@@ -2,8 +2,7 @@ Compare current supported version of FPP with version we are updating to (GitHub
 Identify any changes made to the following:
 
 ## New Lexical Elements
-If any new keywords were added to FPP, update the list of keywords in 
-Updated list of keywords in [`fprime_python_model/fpp_ast/fpp_reserved_words.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/fpp_ast/fpp_reserved_words.py).
+If any new keywords were added to FPP, update the list of keywords in [`fprime_python_model/fpp_ast/fpp_reserved_words.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/fpp_ast/fpp_reserved_words.py).
 
 ## Updated/New Syntax
 Check for new AST and changes to existing AST data structures and update [`fprime_python_model/fpp_ast/fpp_ast.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/fpp_ast/fpp_ast.py).
