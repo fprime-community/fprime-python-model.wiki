@@ -35,7 +35,7 @@ Run mypy on the `fprime_python_model` directory (i.e., `mypy --check-untyped-def
 Run the `black` code formatter in the root directory (i.e., `black .`).
 
 ## Tests
-If `fpp-to-json` test reference files were updated, copy the reference AST, location map, and analysis JSON to the appropriate test case at [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests). 
+If `fpp-to-json` test reference JSON files were updated, copy the reference AST, location map, and analysis JSON to the appropriate test case at [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests). 
 
 If `fpp-to-json` source FPP files were updated, update the FPP file for the test (for example, if `types.fpp` was updated, update the FPP reference file in [`/tests/types/types.fpp`](https://github.com/fprime-community/fprime-python-model/blob/main/tests/types/types.fpp).
 
