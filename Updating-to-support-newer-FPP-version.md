@@ -38,3 +38,5 @@ If new tests were added to `fpp-to-json`, do the following:
   - Location map JSON: suffix with `_locations.json` (for example, `types_locations.json`)
   - Analysis JSON: suffix with `_analysis.json` (for example, `types_analysis.json`)
 - Run `fpp-format` on the `fpp-to-json` source FPP model and copy it to an FPP file in the test directory (name of file should match test name, for example, `types.fpp`.
+
+Once tests have been updated, in the root directory run `pytest` and ensure all tests pass.
