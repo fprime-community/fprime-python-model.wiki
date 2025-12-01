@@ -25,5 +25,5 @@ Update the analysis translator located at [`fprime_python_model/translators/anal
 ## Updated JSON Encoding
 If there are updates to fpp-to-json's JSON encoding (under codegen/JsonEncoder), update the JSON to Python translators:
 - AST translator [`fprime_python_model/translators/ast_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/ast_translator.py)
-- location map translator [`fprime_python_model/translators/loc_map_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/loc_map_translator.py)
-- analysis translator [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
+- Location map translator [`fprime_python_model/translators/loc_map_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/loc_map_translator.py)
+- Analysis translator [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
