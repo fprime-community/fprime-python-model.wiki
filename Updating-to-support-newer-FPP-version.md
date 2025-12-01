@@ -29,6 +29,10 @@ If the `fpp-to-json` JSON format has been updated (under codegen/JsonEncoder), u
 - Location map translator [`fprime_python_model/translators/loc_map_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/loc_map_translator.py)
 - Analysis translator [`fprime_python_model/translators/analysis_translator.py`](https://github.com/fprime-community/fprime-python-model/blob/main/fprime_python_model/translators/analysis_translator.py)
 
+## Type Annotation and Formatting
+Run mypy on the `fprime_python_model` directory (i.e., `mypy --check-untyped-defs fprime_python_model`) and ensure that all type annotation warnings are addressed.
+Run the `black` code formatter in the root directory (i.e., `black .`).
+
 ## Tests
 If `fpp-to-json` test reference files were updated, copy the reference AST, location map, and analysis JSON to the appropriate test case at [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests). 
 
