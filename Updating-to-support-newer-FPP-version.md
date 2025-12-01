@@ -31,6 +31,7 @@ If the `fpp-to-json` JSON format has been updated (under codegen/JsonEncoder), u
 
 ## Type Annotation and Formatting
 Run mypy on the `fprime_python_model` directory (i.e., `mypy --check-untyped-defs fprime_python_model`) and ensure that all type annotation warnings are addressed.
+
 Run the `black` code formatter in the root directory (i.e., `black .`).
 
 ## Tests
