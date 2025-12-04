@@ -37,8 +37,8 @@ Run the `black` code formatter in the root directory (i.e., `black .`).
 ## Tests
 Test reference files are generated based on FPP fpp-to-json's tests. Before running the reference file generator script, clone the FPP repo and checkout the version of FPP we are updating to. Compile FPP and make sure all tools are located at `compiler/bin`.
 
-From the base of the repo, run
-
+To regenerate test reference files, run the following:
+`python3 tests/generate_ref_files.py <path to FPP repo>`
 
 If `fpp-to-json` test reference JSON files were updated, copy the reference AST, location map, and analysis JSON to the appropriate test case at [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests). 
 
