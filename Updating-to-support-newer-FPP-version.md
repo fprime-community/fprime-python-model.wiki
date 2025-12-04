@@ -40,18 +40,4 @@ Test reference files are generated based on FPP fpp-to-json's tests. Before runn
 To regenerate test reference files, run the following:
 `python3 tests/generate_ref_files.py <path to FPP repo>`
 
-If `fpp-to-json` test reference JSON files were updated, copy the reference AST, location map, and analysis JSON to the appropriate test case at [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests). 
-
-If `fpp-to-json` source FPP files were updated, update the FPP file for the test (for example, if `types.fpp` was updated, update the FPP reference file in [`/tests/types/types.fpp`](https://github.com/fprime-community/fprime-python-model/blob/main/tests/types/types.fpp).
-
-If new tests were added to `fpp-to-json`, do the following:
-- Create a new directory under [`tests`](https://github.com/fprime-community/fprime-python-model/tree/main/tests) and name it after the test source FPP (for example, if the test case is called `types.fpp`, create a directory `types`).
-- Copy the reference AST, location map, and analysis JSON to three separate files and ensure they are named accordingly:
-  - AST JSON: suffix with `_ast.json` (for example, `types_ast.json`)
-  - Location map JSON: suffix with `_locations.json` (for example, `types_locations.json`)
-  - Analysis JSON: suffix with `_analysis.json` (for example, `types_analysis.json`)
-- Run `fpp-format` on the `fpp-to-json` source FPP model and copy it to an FPP file in the test directory (name of file should match test name, for example, `types.fpp`.
-
-Ensure that all test JSON files have the correct FPP version in the `fppVersion` field.
-
 Once tests have been updated, in the root directory run `pytest` and ensure all tests pass.
